@@ -44,7 +44,3 @@ Double-click `create_folders.bat`, or run it from CMD. It shows a menu, asks for
 ## Customizing
 
 Open `create_folders.py` and edit the `TEMPLATES` dictionary. Each template is just a list of folders; use `/` for nesting. Add your own template by adding a new entry. (Update `create_folders.bat` too if you want the same change on the menu version.)
-
-## License
-
-MIT — free to use and modify.
